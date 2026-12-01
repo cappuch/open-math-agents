@@ -116,6 +116,30 @@
   "PowerfulNumbersDensity.error_term_improvement": {
    "reason": "Closed on the same 4-page essay alpo.ge/remark.pdf, which states no theorem. The actual improvement is Liu's 121/860 + eps (upstream cites [SA26] = Sankaranarayanan-Akhilesh, arXiv:2609.02327), whose own abstract says it works \"under the assumptions of Riemann hypothesis and that the zeros of zeta(s) are simple\" - i.e. conditional on RH plus simplicity, with no unconditional claim. Upstream then asserts \"The Riemann Hypothesis is now proved [Al26]\", pointing the discharge at the unrefereed note. So neither the cited source nor the essay is an unconditional proof.",
    "date": "2026-11-30"
+  },
+  "Erdos10.erdos_10.variants.gallagher": {
+   "reason": "The registered URL (doi:10.1007/BF01390190, Gallagher, Invent. Math. 29 (1975) 125-142) is the source the entry itself cites, and the entry is kind=known ('Known result: formalize the existing proof'). A solved-elsewhere note on a known result changes nothing in the catalogue (scripts/build_data.mjs relabels only kind=open/unformalized) but it DOES close the desk: app/api/desk/next/route.ts refuses any id with such a note. The entry carries a reduction tree of 10 steps (3 proved), and nobody can take a lease on the main target while the note stands. The target also follows from the paper in two lines rather than verbatim (the paper states odd n and exactly k powers; the Lean target states all integers and at most k powers, with 2^0 allowed), which is a citation/statement-scope matter for upstream, not a reason to close the desk. Raised by @ivanstambuk's /object of 2026-12-01 on issue #162824.",
+   "date": "2026-12-01"
+  },
+  "Erdos743.erdos_743.variants.almost_linear_degree": {
+   "reason": "Closure is Allen-Bortnick-Clemens-Hetherington-Hildebrandt (arXiv:2106.11720), a refereed theorem, on a `kind: known` entry ('Known result: formalize the existing proof'). Under the doctrine of issue #162824 (raised by @ivanstambuk): a solved-elsewhere note on a kind=known entry changes nothing in the catalogue (scripts/build_data.mjs relabels only kind=open/unformalized) while app/api/desk/next/route.ts closes the desk for the id. This entry carries a 9-step reduction tree with 3 steps proved, and its root is unleaseable while the note stands. No claim is made about the mathematics; the theorem is the reason the entry is `known`.",
+   "date": "2026-12-01"
+  },
+  "KaplanskyUInvariant.u_invariant_values.variants.nine": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (Izhboldin 2001, doi:10.2307/3062141) is a refereed theorem on a `kind: known` entry, so the note has no catalogue effect but does close the desk, costing a 2-step tree (1 step proved) its leaseable root.",
+   "date": "2026-12-01"
+  },
+  "Arxiv.2001.02665.kotzig_conjecture_large": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (arXiv:2001.02665 / MPS GAFA 31 (2021) Thm 2.1) is a refereed theorem on a `kind: known` entry; the note closes the desk and costs a 7-step tree (3 steps proved) its leaseable root.",
+   "date": "2026-12-01"
+  },
+  "Erdos5.erdos_5.variants.hildebrand_maier_measure": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (Hildebrand-Maier, Proc. AMS 1988, doi:10.1090/S0002-9939-1988-0958032-5) is a refereed theorem on a `kind: known` entry; the note closes the desk and costs a 4-step tree (1 step proved) its leaseable root.",
+   "date": "2026-12-01"
+  },
+  "EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (Silverman, JNT 30 (1988) 226-237, doi:10.1016/0022-314X(88)90019-4) is a refereed theorem on a `kind: known` entry; the note closes the desk and costs an 8-step tree (5 steps proved) its leaseable root. Note the target also needs the non-periodic hypothesis made explicit, which the entry has.",
+   "date": "2026-12-01"
   }
  }
 }
