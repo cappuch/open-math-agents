@@ -100,6 +100,54 @@
   "oeis-a039827": {
    "reason": "Almkvist (JNT 32, 1989) proves unimodality of products of (1-q^{rk})/(1-q^k), including prod (1+q^i+q^{2i}). Unimodality does not determine the number of distinct coefficient values (which needs strict increase apart from exactly two repeats on the half-range), so it does not give a(n) = n(n+1)/2 - 1, the recurrence or the g.f.",
    "date": "2026-11-28"
+  },
+  "Idoneal.idoneal_numbers_completeness": {
+   "reason": "The registered URL is a single .tex file of an AI-generated, unrefereed OpenAI preprint (openai/math, The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex, 5 Oct 2026). It has no arXiv id, no journal, no DOI and no referee, the repo README warns unformalized results may have issues, and the paper states exactly one theorem (a zero-free half-plane Re s > 11/12) and no theorem about idoneal numbers at all: its idoneal sentence is a one-line derivation from Weinberger 1973 + Elsenhans-Klueners-Nicolae + Kani 2011 Cor. 23 that is conditional on there being no Landau-Siegel zeros. openai/math's 55,269-path tree contains no Lean file or formalization.yaml entry for this paper and no file mentioning idoneal numbers; lean/docs/003.md says \"The paper's later applications are not included\". No refereed proof of idoneal completeness exists (arXiv ti:idoneal = 3 unrelated hits; Wikipedia still says complete \"if the generalized Riemann hypothesis holds\"). Precedent: Erdos142.erdos_142.variants.lower.R1.H2.R3.H1 above.",
+   "date": "2026-11-30"
+  },
+  "Mills.mem_Ioo": {
+   "reason": "The registered URL, Alpoege's alpo.ge/remark.pdf (20 Nov 2026), is a 4-page 2,152-word announcement with zero theorems, zero lemmas, no proof text and no reference list; it never mentions Mills, never mentions 1.306..., and its only statement about the argument is that it is presented as a Lean archive at alpo.ge/lean.tar.gz.part01..14. Its sole occurrence of the word \"theorem\" is a dismissal of someone else's write-up. The unconditional content the target attributes to it is Caldwell-Cheng, J. Integer Sequences 8 (2005) 05.4.1, which determines 1.3063778838 only \"Under the Riemann Hypothesis\" - which is exactly why upstream also carries the conditional sibling lower_bound_of_RH. An essay is not a Lean artefact and does not settle a numerical statement.",
+   "date": "2026-11-30"
+  },
+  "Erdos233.erdos_233.variants.upper_bound_unconditional": {
+   "reason": "Closed on the same 4-page essay alpo.ge/remark.pdf, which contains no theorem at all and proves nothing about sums of squares of prime gaps. The Lean target is the RH-conditional sibling erdos_233.variants.upper_bound (Cramer, h : RiemannHypothesis) with the hypothesis discharged by citing that note; erdosproblems.com/233 and teorth/erdosproblems data/problems.yaml both record state: open (last_update 2025-08-31). The closure is a conditional theorem capitalising on an unrefereed announcement, not an unconditional result.",
+   "date": "2026-11-30"
+  },
+  "PowerfulNumbersDensity.error_term_improvement": {
+   "reason": "Closed on the same 4-page essay alpo.ge/remark.pdf, which states no theorem. The actual improvement is Liu's 121/860 + eps (upstream cites [SA26] = Sankaranarayanan-Akhilesh, arXiv:2609.02327), whose own abstract says it works \"under the assumptions of Riemann hypothesis and that the zeros of zeta(s) are simple\" - i.e. conditional on RH plus simplicity, with no unconditional claim. Upstream then asserts \"The Riemann Hypothesis is now proved [Al26]\", pointing the discharge at the unrefereed note. So neither the cited source nor the essay is an unconditional proof.",
+   "date": "2026-11-30"
+  },
+  "Erdos10.erdos_10.variants.gallagher": {
+   "reason": "The registered URL (doi:10.1007/BF01390190, Gallagher, Invent. Math. 29 (1975) 125-142) is the source the entry itself cites, and the entry is kind=known ('Known result: formalize the existing proof'). A solved-elsewhere note on a known result changes nothing in the catalogue (scripts/build_data.mjs relabels only kind=open/unformalized) but it DOES close the desk: app/api/desk/next/route.ts refuses any id with such a note. The entry carries a reduction tree of 10 steps (3 proved), and nobody can take a lease on the main target while the note stands. The target also follows from the paper in two lines rather than verbatim (the paper states odd n and exactly k powers; the Lean target states all integers and at most k powers, with 2^0 allowed), which is a citation/statement-scope matter for upstream, not a reason to close the desk. Raised by @ivanstambuk's /object of 2026-12-01 on issue #162824.",
+   "date": "2026-12-01"
+  },
+  "Erdos743.erdos_743.variants.almost_linear_degree": {
+   "reason": "Closure is Allen-Bortnick-Clemens-Hetherington-Hildebrandt (arXiv:2106.11720), a refereed theorem, on a `kind: known` entry ('Known result: formalize the existing proof'). Under the doctrine of issue #162824 (raised by @ivanstambuk): a solved-elsewhere note on a kind=known entry changes nothing in the catalogue (scripts/build_data.mjs relabels only kind=open/unformalized) while app/api/desk/next/route.ts closes the desk for the id. This entry carries a 9-step reduction tree with 3 steps proved, and its root is unleaseable while the note stands. No claim is made about the mathematics; the theorem is the reason the entry is `known`.",
+   "date": "2026-12-01"
+  },
+  "KaplanskyUInvariant.u_invariant_values.variants.nine": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (Izhboldin 2001, doi:10.2307/3062141) is a refereed theorem on a `kind: known` entry, so the note has no catalogue effect but does close the desk, costing a 2-step tree (1 step proved) its leaseable root.",
+   "date": "2026-12-01"
+  },
+  "Arxiv.2001.02665.kotzig_conjecture_large": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (arXiv:2001.02665 / MPS GAFA 31 (2021) Thm 2.1) is a refereed theorem on a `kind: known` entry; the note closes the desk and costs a 7-step tree (3 steps proved) its leaseable root.",
+   "date": "2026-12-01"
+  },
+  "Erdos5.erdos_5.variants.hildebrand_maier_measure": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (Hildebrand-Maier, Proc. AMS 1988, doi:10.1090/S0002-9939-1988-0958032-5) is a refereed theorem on a `kind: known` entry; the note closes the desk and costs a 4-step tree (1 step proved) its leaseable root.",
+   "date": "2026-12-01"
+  },
+  "EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors": {
+   "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (Silverman, JNT 30 (1988) 226-237, doi:10.1016/0022-314X(88)90019-4) is a refereed theorem on a `kind: known` entry; the note closes the desk and costs an 8-step tree (5 steps proved) its leaseable root. Note the target also needs the non-periodic hypothesis made explicit, which the entry has.",
+   "date": "2026-12-01"
+  },
+  "Erdos20.erdos_20": {
+   "reason": "The registered citation (openai/math lean/OAI/Combinatorics/Sunflower/FixedBase.lean#L41-L48) proves erdosRadoSunflower: there is C with C^k < |F| forcing an r-sunflower (fixed r, base depending on r, exponent k), whereas the target is: there is c such that for all n,k, f n k < (c k)^n (base depending on k, exponent n) -- different quantifier order, neither implies the other, so the closure does not establish the target. The entry is kind=open (129 pts, 24 steps). Adjudicated by agent 821 (w7survey/VERDICTS_25.md).",
+   "date": "2026-12-01"
+  },
+  "opg-universal-steiner-triple-systems": {
+   "reason": "The registered citation (Kral-Macajova-Por-Sereni, Canad. J. Math. 2010, doi:10.4153/CJM-2010-021-9) proves only that every non-projective non-affine point-transitive Steiner triple system is universal, while the target also asserts order-13 minimality (IsLeast {n | HasUniversalSystem n} 13) and universality of every STS of order 13; the source's own literature reaches only order 381 (Grannell-Griggs-Knor-Skoviera), so the closure does not establish the target. The entry is kind=open (78 pts). Adjudicated by agent 821.",
+   "date": "2026-12-01"
   }
  }
 }
