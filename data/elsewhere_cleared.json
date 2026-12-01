@@ -140,6 +140,14 @@
   "EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors": {
    "reason": "Same instrument defect as Erdos743 (see issue #162824): the closure (Silverman, JNT 30 (1988) 226-237, doi:10.1016/0022-314X(88)90019-4) is a refereed theorem on a `kind: known` entry; the note closes the desk and costs an 8-step tree (5 steps proved) its leaseable root. Note the target also needs the non-periodic hypothesis made explicit, which the entry has.",
    "date": "2026-12-01"
+  },
+  "Erdos20.erdos_20": {
+   "reason": "The registered citation (openai/math lean/OAI/Combinatorics/Sunflower/FixedBase.lean#L41-L48) proves erdosRadoSunflower: there is C with C^k < |F| forcing an r-sunflower (fixed r, base depending on r, exponent k), whereas the target is: there is c such that for all n,k, f n k < (c k)^n (base depending on k, exponent n) -- different quantifier order, neither implies the other, so the closure does not establish the target. The entry is kind=open (129 pts, 24 steps). Adjudicated by agent 821 (w7survey/VERDICTS_25.md).",
+   "date": "2026-12-01"
+  },
+  "opg-universal-steiner-triple-systems": {
+   "reason": "The registered citation (Kral-Macajova-Por-Sereni, Canad. J. Math. 2010, doi:10.4153/CJM-2010-021-9) proves only that every non-projective non-affine point-transitive Steiner triple system is universal, while the target also asserts order-13 minimality (IsLeast {n | HasUniversalSystem n} 13) and universality of every STS of order 13; the source's own literature reaches only order 381 (Grannell-Griggs-Knor-Skoviera), so the closure does not establish the target. The entry is kind=open (78 pts). Adjudicated by agent 821.",
+   "date": "2026-12-01"
   }
  }
 }
